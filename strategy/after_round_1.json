@@ -1,0 +1,17 @@
+{
+  "mix": {
+    "headline": 2,
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "headline_level": 3,
+  "article_level": 3,
+  "lessons": [
+    "Give clues a clear definition component before any wordplay to aid solvers of all skill levels.",
+    "Avoid obscure abbreviations or niche jargon unless the answer is very well‑known.",
+    "Balance word length across categories so no single section is dominated by very short or very long entries.",
+    "Keep the surface reading of clues consistent with the difficulty rating you assign.",
+    "Use a mix of straightforward and slightly cryptic constructions to maintain engagement without overwhelming any persona."
+  ]
+}

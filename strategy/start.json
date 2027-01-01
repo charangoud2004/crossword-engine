@@ -1,0 +1,11 @@
+{
+  "mix": {
+    "headline": 2,
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "headline_level": 3,
+  "article_level": 3,
+  "lessons": []
+}

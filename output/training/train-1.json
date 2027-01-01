@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "###C#GAZA",
+    "###L#U###",
+    "###E#A###",
+    "###MENTOR",
+    "#Y#E#O#W#",
+    "#O#N###N#",
+    "NUSSEIBEH",
+    "#N#####R#",
+    "#GREAVES#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CLEMENS",
+      "clue": "Opponent defeated by Greaves in the World Championship final",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GAZA",
+      "clue": "Region where the planned 50 mini‑pitches were to be built",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GUANO",
+      "clue": "Unlikely metaphor for the cultural impact of the bird franchise.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
+        "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MENTOR",
+      "clue": "How a bandmate described Valli’s influence on younger singers.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "OWNERS",
+      "clue": "Group that benefited from a sweetheart loan arrangement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Manchester City owners received £120m in taxpayer-funded property loans",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "YOUNG",
+      "clue": "Man sentenced for life after drug‑facilitated assault",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Catching chemical rapists requires paradigm shift in policing, official says",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "NUSSEIBEH",
+      "clue": "UAE candidate whose nomination sparked a diplomatic row",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GREAVES",
+      "clue": "World‑class female darts player who beat Clemens at the championship",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CLEMENS"
+        },
+        {
+          "word": "2A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "4D",
+          "guess": "OWNERS"
+        },
+        {
+          "word": "6A",
+          "guess": "ABDULAZIZ"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "GIANT"
+        },
+        {
+          "word": "3A",
+          "guess": "MENTOR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CLEMENS"
+        },
+        {
+          "word": "2D",
+          "guess": "GUANO"
+        },
+        {
+          "word": "4D",
+          "guess": "OWNERS"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2A",
+          "guess": "GLEN"
+        },
+        {
+          "word": "3A",
+          "guess": "MENTOR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CLEMENS"
+        },
+        {
+          "word": "2D",
+          "guess": "TWEET"
+        },
+        {
+          "word": "3A",
+          "guess": "ICONIC"
+        },
+        {
+          "word": "5D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "6A",
+          "guess": "NUSSEIBEH"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2A",
+          "guess": "LOND"
+        },
+        {
+          "word": "2D",
+          "guess": "CHIRP"
+        },
+        {
+          "word": "3A",
+          "guess": "MENTOR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

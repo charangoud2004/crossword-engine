@@ -1,0 +1,17 @@
+{
+  "mix": {
+    "headline": 5,
+    "sports": 0,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "headline_level": 3,
+  "article_level": 2,
+  "lessons": [
+    "Include at least two pure definition clues per puzzle to give solvers a clear foothold.",
+    "Limit obscure proper‑names to one per category; favour well‑known names.",
+    "Make headline clues solvable without specialised knowledge; keep them surface‑readable.",
+    "Keep clue length under twelve words to avoid overwhelming solvers.",
+    "Balance answer lengths across categories so no section feels disproportionately hard."
+  ]
+}

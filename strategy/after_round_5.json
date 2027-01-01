@@ -1,0 +1,17 @@
+{
+  "mix": {
+    "headline": 4,
+    "sports": 1,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "headline_level": 3,
+  "article_level": 2,
+  "lessons": [
+    "Blend cryptic wordplay with straight definitions in both headlines and articles to vary difficulty without relying on niche knowledge.",
+    "Limit the use of very short (≤4‑letter) answers to no more than two per puzzle to avoid trivial fills.",
+    "Keep proper‑name clues clear and avoid obscure names unless they are central to the story.",
+    "Ensure each article section contains at least one surface‑level wordplay clue to maintain engagement.",
+    "Balance the proportion of headline versus article clues so no single section dominates the solve rate."
+  ]
+}

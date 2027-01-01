@@ -1,0 +1,4 @@
+.env
+__pycache__/
+# Full article text belongs to the Guardian, so it is not published
+data/

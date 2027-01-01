@@ -1,0 +1,17 @@
+{
+  "mix": {
+    "headline": 4,
+    "sports": 1,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "headline_level": 2,
+  "article_level": 2,
+  "lessons": [
+    "Start each clue with a clear definition before adding wordplay or surface tricks.",
+    "Avoid obscure abbreviations unless the answer is extremely well‑known.",
+    "Include at least one straightforward clue in every category to anchor solvers.",
+    "Balance clue length and answer length across categories to prevent any section feeling too easy or too hard.",
+    "Match the surface reading tone to the assigned difficulty level for consistency."
+  ]
+}

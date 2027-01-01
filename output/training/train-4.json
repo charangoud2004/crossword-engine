@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "#STORES#A",
+    "#####M##T",
+    "#CROSBY#T",
+    "O####A##A",
+    "CONCERN#C",
+    "E##U#G##K",
+    "A##BLONDE",
+    "N##A####D"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "STORES",
+      "clue": "Retail locations the chain operates across the country",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "EMBARGO",
+      "clue": "Long‑standing US trade restriction the UK has historically opposed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ATTACKED",
+      "clue": "Term describing the US action against the Caribbean nation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why has the US attacked Cuba, and what might happen next?",
+        "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CROSBY",
+      "clue": "Legendary crooner whose posthumous album topped charts after 69 years",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "OCEAN",
+      "clue": "R&B artist releasing first track in six years, evoking holiday heartache",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CONCERN",
+      "clue": "UK's expressed feeling about the US strike on the island",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "CUBA",
+      "clue": "Island nation at the center of the disputed strike",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "BLONDE",
+      "clue": "Previous studio album that hit the ten‑year mark in 2025",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STORES"
+        },
+        {
+          "word": "2D",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "4A",
+          "guess": "BINGCO"
+        },
+        {
+          "word": "5D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERN"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "8A",
+          "guess": "BLONDE"
+        },
+        {
+          "word": "4A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STORES"
+        },
+        {
+          "word": "2D",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "4A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "5D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERN"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "8A",
+          "guess": "BLONDE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STORES"
+        },
+        {
+          "word": "2D",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "4A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "5D",
+          "guess": "FRANK"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERN"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "8A",
+          "guess": "BLONDE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

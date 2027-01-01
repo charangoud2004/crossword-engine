@@ -1,0 +1,17 @@
+{
+  "mix": {
+    "headline": 5,
+    "sports": 0,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "headline_level": 4,
+  "article_level": 3,
+  "lessons": [
+    "Use more surface‑level wordplay in headline clues to raise difficulty without requiring specialist knowledge.",
+    "Add at least one cryptic‑definition style clue in each article section to diversify difficulty.",
+    "Limit the number of very short (≤4‑letter) answers per puzzle to avoid easy fill‑ins.",
+    "When increasing difficulty, ensure clue phrasing remains unambiguous to avoid frustration.",
+    "Balance the proportion of proper‑names across categories; keep obscure names to a minimum."
+  ]
+}

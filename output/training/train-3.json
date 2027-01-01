@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#########",
+    "##ATTACKS",
+    "B#R###H##",
+    "U#N#PEERS",
+    "R#O#O#C##",
+    "NOLAN#K##",
+    "H#D#C#O##",
+    "A###HOULT",
+    "M###O#T##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ATTACKS",
+      "clue": "Russian actions that killed at least 19 before the truce",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+        "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ARNOLD",
+      "clue": "Former California governor who posted a tribute on social media",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood ",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CHECKOUT",
+      "clue": "Final dart throw that secured a 92 finish",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Labour leader proposing to replace the Lords with an elected senate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "PEERS",
+      "clue": "House of Lords members with low attendance rates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "PONCHO",
+      "clue": "Iconic garment Eastwood wore in his signature squint scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood ",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NOLAN",
+      "clue": "Lord whose seven principles guide parliamentary conduct",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "HOULT",
+      "clue": "Goalkeeper who helped West Brom avoid relegation in 2004‑05",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ATTACKS"
+        },
+        {
+          "word": "1D",
+          "guess": "WILSON"
+        },
+        {
+          "word": "2D",
+          "guess": "CHECKOUT"
+        },
+        {
+          "word": "4A",
+          "guess": "PEERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PONCHO"
+        },
+        {
+          "word": "6A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "1D",
+          "guess": "ARNOLD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ATTACKS"
+        },
+        {
+          "word": "1D",
+          "guess": "ARNOLD"
+        },
+        {
+          "word": "4A",
+          "guess": "PEERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PONCHO"
+        },
+        {
+          "word": "6A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NEWSOM"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "PEERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PONCHO"
+        },
+        {
+          "word": "5A",
+          "guess": "NOLAN"
+        },
+        {
+          "word": "6A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "1A",
+          "guess": "ATTACKS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
